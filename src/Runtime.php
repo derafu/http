@@ -122,8 +122,10 @@ final class Runtime
      */
     public static function getApplicationContext(): array
     {
-        // Merge server and environment variables.
-        $context = ValueType::map()->parse(array_merge($_SERVER, $_ENV), source: 'HTTP application context');
+        // Server and environment variables, the environment ones over the
+        // server ones. The keys are kept as they are, so a key that is not a
+        // name is reported as it was given.
+        $context = ValueType::map()->parse(array_replace($_SERVER, $_ENV), source: 'HTTP application context');
 
         // Application environment settings.
         $context['APP_ENV'] = $context['APP_ENV'] ?? 'dev';

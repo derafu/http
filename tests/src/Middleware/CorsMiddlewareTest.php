@@ -180,7 +180,7 @@ final class CorsMiddlewareTest extends TestCase
             ],
             'methods that are not a list' => [
                 [['path' => '.*', 'allowedMethods' => ['a' => 'GET']]],
-                'The key "rules.0.allowedMethods" must be of type list<string>, array given.',
+                'The key "rules.0.allowedMethods.a" must be of type int key, string given.',
             ],
             'credentials that are not true or false' => [
                 [['path' => '.*', 'allowCredentials' => 'yes']],

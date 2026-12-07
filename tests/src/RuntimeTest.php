@@ -251,7 +251,7 @@ final class RuntimeTest extends TestCase
             }
 
             $this->expectException(TypeMismatchException::class);
-            $this->expectExceptionMessage('The value at "$" of HTTP application context must be of type map, array given.');
+            $this->expectExceptionMessage('The value at "-1" of HTTP application context must be of type string key, int given.');
 
             Runtime::getApplicationContext();
         } finally {

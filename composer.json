@@ -38,17 +38,17 @@
         "psr/http-server-middleware": "^1.0",
         "php-di/invoker": "^2.3",
         "nyholm/psr7": "^1.8",
-        "mezzio/mezzio-session": "^1.17",
-        "mezzio/mezzio-flash": "^1.10",
-        "mezzio/mezzio-authentication": "^1.13"
+        "mezzio/mezzio-session": "^1.18",
+        "mezzio/mezzio-flash": "^1.11",
+        "mezzio/mezzio-authentication": "^1.14"
     },
     "require-dev": {
         "ext-xdebug": "*",
         "friendsofphp/php-cs-fixer": "^3.95",
-        "phpstan/phpstan": "^2.3",
-        "phpunit/phpunit": "^13.4",
-        "symfony/rate-limiter": "^8.1",
-        "nikic/php-parser": "^5.9"
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5",
+        "symfony/rate-limiter": "^8.2",
+        "nikic/php-parser": "^5.10"
     },
     "suggest": {
         "symfony/rate-limiter": "For rate limiting middleware.",
@@ -60,7 +60,7 @@
         "phpcs-fix": "vendor/bin/php-cs-fixer fix -v --config=php-cs-fixer.php",
         "phpcs": "vendor/bin/php-cs-fixer fix -v --dry-run --diff --config=php-cs-fixer.php",
         "phpstan": "vendor/bin/phpstan analyse --configuration=phpstan.neon --memory-limit=1G",
-        "phpstan-export": "vendor/bin/phpstan analyse --configuration=phpstan.neon --level 9 --generate-baseline",
+        "phpstan-export": "vendor/bin/phpstan analyse --configuration=phpstan.neon --level 10 --generate-baseline",
         "build": "npm run build"
     },
     "minimum-stability": "dev",
